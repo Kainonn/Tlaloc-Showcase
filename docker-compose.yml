@@ -1,0 +1,19 @@
+services:
+  tlaloc-api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: tlaloc-api
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./:/app
+      - ./.env:/app/.env:ro
+    command: ["/app/docker/entrypoint.sh"]
+    networks:
+      - *_net
+
+networks:
+  *_net:
+    external: true

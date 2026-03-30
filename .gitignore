@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local environments
+.venv/
+.env
+
+# Runtime artifacts
+logs/*.log
+
+# IDE
+.vscode/
